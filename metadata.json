@@ -1,0 +1,6 @@
+{
+  "name": "EnzyLab: Cinética y Regulación Enzimática",
+  "description": "Entorno virtual interactivo universitario de bioquímica para el modelado 3D de enzimas, simulación cinemática de Michaelis-Menten y Lineweaver-Burk, inhibición farmacológica y evaluación catalítica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
